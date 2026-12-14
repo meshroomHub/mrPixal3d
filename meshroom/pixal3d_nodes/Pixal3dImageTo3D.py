@@ -8,7 +8,7 @@ from meshroom.core.utils import VERBOSE_LEVEL
 
 
 class Pixal3dImageTo3D(desc.Node):
-    category = "pixal3d"
+    category = "Mesh/Image to 3D"
 
     documentation = """
 Generates a textured PBR mesh (GLB) from each view of an SfMData with [Pixal3D](https://github.com/TencentARC/Pixal3D),

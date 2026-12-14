@@ -8,7 +8,7 @@ from meshroom.core.utils import VERBOSE_LEVEL
 
 
 class Pixal3dImageMasking(desc.Node):
-    category = "pixal3d"
+    category = "Mesh/Image to 3D"
 
     documentation = """
 Object mask of each view of an SfMData, with the background removal model of the Pixal3D pipelines (BiRefNet or

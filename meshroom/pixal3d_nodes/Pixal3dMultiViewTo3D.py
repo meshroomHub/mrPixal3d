@@ -13,7 +13,7 @@ def _coordinate(axis):
 
 
 class Pixal3dMultiViewTo3D(desc.Node):
-    category = "pixal3d"
+    category = "Mesh/Image to 3D"
 
     documentation = """
 Generates a textured PBR mesh (GLB), in the SfM frame, from all the posed views of an SfMData with
